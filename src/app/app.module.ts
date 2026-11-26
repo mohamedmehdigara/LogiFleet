@@ -8,6 +8,7 @@ import { DashboardComponent } from './components/dashboard/dashboard.component';
 import { ShipmentWizardComponent } from './components/shipment-wizard/shipment-wizard.component';
 import { ShipmentListComponent } from './components/shipment-list/shipment-list.component';
 import { DriverManagementComponent } from './components/driver-management/driver-management.component';
+import { ShipmentAssignmentComponent } from './components/shipment-assignment/shipment-assignment.component';
 
 @NgModule({
   declarations: [
@@ -15,7 +16,8 @@ import { DriverManagementComponent } from './components/driver-management/driver
     DashboardComponent,
     ShipmentWizardComponent,
     ShipmentListComponent,
-    DriverManagementComponent
+    DriverManagementComponent,
+    ShipmentAssignmentComponent
   ],
   imports: [
     BrowserModule,

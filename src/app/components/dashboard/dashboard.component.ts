@@ -55,10 +55,11 @@ import { FleetService } from '../../services/fleet.service';
           <app-shipment-list></app-shipment-list>
         </div>
 
-        <!-- Right Col: Wizard Form Component (Sticky Sidebar) -->
+        <!-- Right Col: Wizard Form & Dispatch Assignment (Sticky Sidebar) -->
         <div class="lg:col-span-1">
-          <div class="sticky top-6">
+          <div class="sticky top-6 space-y-6">
             <app-shipment-wizard></app-shipment-wizard>
+            <app-shipment-assignment></app-shipment-assignment>
           </div>
         </div>
       </main>
